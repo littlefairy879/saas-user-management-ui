@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Management</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>User Management</h1>
+<p>Manage all users in one place.</p>
+
+<div class="top-bar">
+<input type="text" placeholder="Search">
+
+<select>
+<option>Role</option>
+<option>Admin</option>
+<option>User</option>
+</select>
+
+<select>
+<option>Status</option>
+<option>Active</option>
+<option>Inactive</option>
+<option>Banned</option>
+</select>
+
+<button class="add-btn">Add User</button>
+</div>
+
+<table>
+<thead>
+<tr>
+<th>Full Name</th>
+<th>Email</th>
+<th>Status</th>
+<th>Role</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>John Smith</td>
+<td>john@gmail.com</td>
+<td><span class="active">Active</span></td>
+<td>Admin</td>
+</tr>
+
+<tr>
+<td>Olivia Bennett</td>
+<td>olly@gmail.com</td>
+<td><span class="inactive">Inactive</span></td>
+<td>User</td>
+</tr>
+
+<tr>
+<td>Daniel Warren</td>
+<td>dwarren@gmail.com</td>
+<td><span class="banned">Banned</span></td>
+<td>User</td>
+</tr>
+
+<tr>
+<td>Chloe Hayes</td>
+<td>chloe@gmail.com</td>
+<td><span class="pending">Pending</span></td>
+<td>Guest</td>
+</tr>
+
+<tr>
+<td>Marcus Reed</td>
+<td>marcus@gmail.com</td>
+<td><span class="suspended">Suspended</span></td>
+<td>User</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+
+</body>
+</html>
